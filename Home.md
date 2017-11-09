@@ -7,7 +7,7 @@
 - gh:openmaptiles/openmaptiles を Windows 7 で使う場合の苦労話
 - gh:openmaptiles/openmaptiles でのデータ規模と処理時間の関係
 - [[Tangram で重ね合わせを行うには]]
-- 量レベル q という考え方
+- [[量レベル q という考え方]]
 - 量レベル q を使って実際に量を評価してみる
 - [[様々な OSM ベクトルタイルの比較]]
 - 少数点数ズームレベルと縮尺の関係
