@@ -40,6 +40,16 @@ class Fixnum
   end
 end
 ```
-この実装の場合、たまたま 0 に対する q も 0 となって、エラーにならない有利さがあります。（普通に Math.log とかを使うと、マジメにエラーを返してくることになります。）
+
+もちろん、私は Ruby よりも JavaScript をワーキングランゲージとして重視することにしたのですから、JavaScript での実装も重要です。次のような形でどうでしょうか。
+```javascript
+const q = function(v) {
+  for(let i = 0; true; i++) {
+    if(v / (2 ** i) < 1) return i - 1
+  }
+} // may subject to change
+```
+
+これらの実装の場合、たまたま 0 に対する q も 0 となって、エラーにならない有利さがあります。（普通に Math.log とかを使うと、マジメにエラーを返してくることになります。）
 
 この実装は、https://github.com/hfu/q に置くことにしようと思います。
