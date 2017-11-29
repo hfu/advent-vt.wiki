@@ -4,8 +4,11 @@
 - 今回アドベントカレンダーでの hfu の記事群の構成
 - なぜ gh:openmaptiles/openmaptiles を選択するのか
 - 私が選択した技術体系
+- 質問への応答
+- gh:openmaptiles/openmaptiles を Mac で使う話
 - gh:openmaptiles/openmaptiles を Windows 7 で使う場合の苦労話
 - gh:openmaptiles/openmaptiles でのデータ規模と処理時間の関係
+- nevta
 - [[Tangram で重ね合わせを行うには]]
 - [[量レベル q という考え方]]
 - [[量レベル q を使ったベクトルタイル時代の量の評価]]
