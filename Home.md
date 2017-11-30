@@ -1,7 +1,7 @@
 [ベクトルタイル Advent Calendar 2017](https://qiita.com/advent-calendar/2017/vt) への参加者が少なかった場合に備えて、記事の原稿を蓄積するウィキです。
 
 ## 記事案
-- 今回アドベントカレンダーでの hfu の記事群の構成
+- [[ベクトルタイルアドベントカレンダーで私が書きたいこと]]
 - なぜ gh:openmaptiles/openmaptiles を選択するのか
 - 私が選択した技術体系
 - 質問への応答
