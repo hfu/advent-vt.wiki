@@ -5,11 +5,9 @@
 - [[そもそもベクトルタイルをどう説明するか]]
 - [[私が選択した技術体系]]
 - [[頂いた質問への応答]]
+- [[openmaptiles を使うにあたっての細かなノウハウ]]
 - [[様々な OSM ベクトルタイルの比較]]
 - 2017 年にはベクトルタイルでは何が起こったのか - ベクトルタイルスキームの話
-- gh:openmaptiles/openmaptiles を Mac で使う話
-- gh:openmaptiles/openmaptiles を Windows 7 で使う場合の苦労話
-- gh:openmaptiles/openmaptiles でのデータ規模と処理時間の関係
 - nevta
 - [[Tangram で重ね合わせを行うには]]
 - [[量レベル q という考え方]]
