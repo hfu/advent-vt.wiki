@@ -1,3 +1,0 @@
-- gh:openmaptiles/openmaptiles を Mac で使う話
-- gh:openmaptiles/openmaptiles を Windows 7 で使う場合の苦労話
-- gh:openmaptiles/openmaptiles でのデータ規模と処理時間の関係
