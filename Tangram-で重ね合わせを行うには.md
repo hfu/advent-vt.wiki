@@ -9,6 +9,7 @@ Tilezen では client side order range を次のように提案しています�
 
 Tangram の上に例えば GeoJSON や CenterCross を載せようとしたときに、うまく表示されないという事象はありませんか。その場合には、z-index を 500 よりも上に上げれば大丈夫です。
 
+## See Also
 https://github.com/hfu/tangram-ppvt/blob/master/index.html#L17 では、このことを意識しています。
 
 ## 出典
