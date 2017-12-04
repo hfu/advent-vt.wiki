@@ -26,4 +26,4 @@
 - 12/25: 2018年のベクトルタイルはどうなるのか
 
 ## 関連記事
-- 12/5 [FOSS4G Advent Calendar](https://qiita.com/advent-calendar/2017/foss4g): ベクトルタイルに効く FOSS4G
+- 12/5 [FOSS4G Advent Calendar](https://qiita.com/advent-calendar/2017/foss4g): [ベクトルタイルに効く FOSS4G](https://qiita.com/hfu/private/dd4e046676a0abf0e5a5)
