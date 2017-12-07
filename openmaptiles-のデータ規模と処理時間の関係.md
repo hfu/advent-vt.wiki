@@ -8,7 +8,7 @@ congo-democratic-republic | 95MB | 4m34s | 1h56m | 35万 | 53tiles/s
 egypt | 34MB | 1m43s | 14h4m | 338万 | 76tiles/s
 estonia | 65MB | 3m21s | 1h42m | 53万 | 94tiles/s
 ethiopia | 34MB | 1m35s | 1h10m | 24万 | 71tiles/s
-europe | 19GB | 72h58m | - (終了させず) | - (終了させず) | (18tiles/s)
+europe | 19GB | 72h58m | 終了させず | 終了させず | (18tiles/s)
 fiji | 6MB | 16s | 6m23s | 4万 | 108tiles/s
 germany | 3GB | 6h8m | 1d0h18m | 281万 | 108tiles/s
 guinea | 48MB | 2m6s | 47m3s | 18万 | 65tiles/s
