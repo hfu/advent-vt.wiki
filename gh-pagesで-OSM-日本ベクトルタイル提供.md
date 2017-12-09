@@ -61,4 +61,4 @@ map.addControl(new mapboxgl.NavigationControl());
 </html>
 ```
 
-なお、この HTML コードでは、フォントについても https://github.com/hfu/noto-jp でホストしているものを使っており、Mapbox さんのサーバインフラに頼ることなくベクトルタイルベースのウェブ地図を実現できることのでもにもなっています。
+なお、この HTML コードでは、フォントについても https://github.com/hfu/noto-jp でホストしているものを使っており、Mapbox さんのサーバインフラに頼ることなくベクトルタイルベースのウェブ地図を実現できることのデモにもなっています。
