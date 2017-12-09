@@ -11,6 +11,8 @@
 - 12/8 [[openmaptiles のデータ規模と処理時間の関係]]
 - 12/9 (tmizu23 さんが執筆くださる)
 - 12/10 [[gh pagesで OSM 日本ベクトルタイル提供]]
+- 12/11 [[OSM 日本ベクトルタイルを ArcGIS API for JavaScript で消費する]]
+- 12/12 [[ベクトルタイルは CORS しよう]]
 - nevta
 - [[Tangram で重ね合わせを行うには]]
 - [[量レベル q という考え方]]
