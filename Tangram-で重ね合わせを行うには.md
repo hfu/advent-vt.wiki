@@ -13,4 +13,4 @@ Tangram の上に例えば GeoJSON や CenterCross を載せようとしたと�
 https://github.com/hfu/tangram-ppvt/blob/master/index.html#L17 では、このことを意識しています。
 
 ## 出典
-TODO
+https://github.com/tilezen/vector-datasource/blob/master/docs/layers.md
