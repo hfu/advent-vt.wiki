@@ -1,4 +1,4 @@
-# Mapzen, Tangra, Tilezen
+# Mapzen, Tangram, Tilezen
 ニューヨークを本拠にする Mapzen さんは、Leaflet でバイナリベクトルタイルを読むためのソフトウェアである Tangram の提供者として有名です。Tangram は表示の設定を scene.yaml という YAML ファイルで行い、柔軟な設定を心地よいコードで行える特徴があります。Mapzen さんはソフトウェアの提供だけではなく、タイルの提供も行っており、（ベクトル）タイル提供のためのソフトウェアの一群を [Tilezen](https://github.com/tilezen/)で提供しています。
 
 # Tangram でベクトルを重ねるなら z-index を 500 よりも上に
