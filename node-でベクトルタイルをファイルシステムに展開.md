@@ -1,0 +1,1 @@
+(fan-out を node で再実装)
